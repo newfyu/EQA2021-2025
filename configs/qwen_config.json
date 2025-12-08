@@ -1,0 +1,16 @@
+{
+  "name": "qwen",
+  "model": "qwen-vl",
+  "base_url": "http://127.0.0.1:3333/v1",
+  "api_key_env": "JZL_API_KEY",
+  "prompts": [
+    ""
+  ],
+  "output_filename": "qwen_results_pt.json",
+  "stream": true,
+  "temperature": 0,
+  "image_input": "image_url",
+  "text_first": true,
+  "strip_think_tag": true,
+  "max_pixels": 802816
+}

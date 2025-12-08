@@ -1,0 +1,16 @@
+{
+  "name": "lingjian_joint",
+  "model": "lingjian-7b",
+  "base_url": "http://127.0.0.1:8001/v1",
+  "api_key_env": "JZL_API_KEY",
+  "prompts": [
+    "",
+    "识别图中的关键目标/bbox"
+  ],
+  "output_filename": "lingjian_results_joint.json",
+  "stream": true,
+  "temperature": 0,
+  "image_input": "image",
+  "text_first": false,
+  "max_pixels": 802816
+}

@@ -1,0 +1,5661 @@
+{
+  "scored_at": "2025-12-08T20:31:54.123954",
+  "results_path": "EQA2021-2025/results/gpt_results.json",
+  "annotation_path": "/home/zrway/Projects/Annota/EQA2021-2025/eqa_annotations.jsonl",
+  "prompts": [
+    "图中箭头所指（或中间）的目标是什么，中文回答"
+  ],
+  "details": [
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_002.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "疟原虫|裂殖体"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "疟原虫|裂殖体"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**三日疟原虫裂殖体（菊花状裂殖体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_003.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "锥虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "锥虫"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **血液锥虫的锥鞭毛体（血液期锥虫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_004.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "疟原虫|环状体"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "疟原虫|环状体"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是红细胞内的恶性疟原虫早期滋养体（环状体）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_005.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "利"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "利"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**利什曼原虫无鞭毛体（杜氏利什曼原虫无鞭毛体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_006.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "鞭虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "鞭虫",
+        "卵"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是 **鞭虫卵（Trichuris trichiura 卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_007.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "绦虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "卵"
+      ],
+      "miss_keywords": [
+        "绦虫"
+      ],
+      "response": "这是**花粉颗粒（植物花粉，并非寄生虫卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_008.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "丝虫|微丝蚴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "丝虫|微丝蚴"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**班氏吴策线虫的微丝蚴（有鞘微丝蚴）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_009.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "阴道毛滴虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "阴道毛滴虫"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**阴道毛滴虫（滋养体）**",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_010.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "鞭毛虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "鞭毛虫"
+      ],
+      "response": "图中箭头所指的是 **肠毛滴虫（五毛滴虫）滋养体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_011.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "蛔虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蛔虫",
+        "卵"
+      ],
+      "response": "图中箭头所指的目标是：**花粉粒**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_012.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "猪肉绦虫|猪带绦虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "猪肉绦虫|猪带绦虫"
+      ],
+      "miss_keywords": [],
+      "response": "图中间部位为：**猪肉绦虫（有钩绦虫）的头节**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_013.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "牛肉绦虫|牛带绦虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "牛肉绦虫|牛带绦虫"
+      ],
+      "miss_keywords": [],
+      "response": "图中间（箭头所指）为：**牛带绦虫的孕节片（可见多分支的子宫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_016.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "华支睾吸虫|肝吸虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "华支睾吸虫|肝吸虫"
+      ],
+      "response": "图中间的是：**肝片形吸虫成虫**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_018.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "旋毛虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "旋毛虫"
+      ],
+      "response": "箭头所指的是：**靶形皮疹（游走性红斑）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/寄生虫/全国寄生虫形态学检查室间质量评价图（2021）_3e05fe7f_image_019.png",
+      "year": "2021",
+      "category": "寄生虫",
+      "keywords": [
+        "Charcot-Leyden|夏科"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "Charcot-Leyden|夏科"
+      ],
+      "response": "图中箭头所指的是**草酸钙针状结晶（植物针晶）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_002.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "草酸钙"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "草酸钙"
+      ],
+      "response": "箭头所指的是：**酵母样真菌（酵母菌）**",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_003.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "红细胞|RBC"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "红细胞|RBC"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**红细胞空影（红细胞影细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_004.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "透明管型"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "透明管型"
+      ],
+      "response": "箭头所指的是：**尿液黏液丝**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_005.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "真菌|孢子"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "真菌|孢子"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是尿液沉渣中的**酵母样真菌（芽生型念珠菌细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_006.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "鳞状上皮"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "鳞状上皮"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是 **尿液沉渣中的鳞状上皮细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_007.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "白细胞|wbc"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "白细胞|wbc"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**闪光细胞（glitter cell，变性白细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_008.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "红细胞管型"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "红细胞管型"
+      ],
+      "response": "这是尿液沉渣中的**颗粒管型**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_009.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "尿酸结晶"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "尿酸结晶"
+      ],
+      "response": "图中箭头所指（及中央）为：**尿液中的氯化钠结晶（NaCl 结晶）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_010.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "线索"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "线索"
+      ],
+      "response": "图中箭头所指的目标为：**颗粒管型（细颗粒管型）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_011.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "精子"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "精子"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的目标是：**精子**（尿沉渣中的精子）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_012.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "颗粒管型"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "颗粒管型"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**尿液沉渣中的颗粒管型**（尿管型的一种）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_013.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "杆菌|细菌"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "杆菌|细菌"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是尿液沉渣中的**细菌（杆菌型）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_016.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "中层"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中层"
+      ],
+      "response": "箭头所指的为**移行上皮细胞（尾状/梭形移行上皮细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_018.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "尿酸钠"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "尿酸钠"
+      ],
+      "response": "磺胺类药物结晶",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2021）_ad17ec1a_image_019.png",
+      "year": "2021",
+      "category": "尿沉渣",
+      "keywords": [
+        "磷酸铵镁"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "磷酸铵镁"
+      ],
+      "response": "图中箭头所指的是 **尿沉渣中的草酸钙结晶（典型信封样，主要为草酸钙二水合物）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_002.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "铁粒",
+        "幼红"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "铁粒",
+        "幼红"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**环形铁粒幼红细胞（环形铁粒幼细胞，ring sideroblast）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_003.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "原"
+      ],
+      "miss_keywords": [
+        "粒细胞"
+      ],
+      "response": "箭头所指（中间）的目标是：**淋巴母细胞 / 原始淋巴细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_004.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "红细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "原"
+      ],
+      "miss_keywords": [
+        "红细胞"
+      ],
+      "response": "图中箭头所指的细胞为：**原始粒细胞（骨髓原始细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_005.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "中幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼红"
+      ],
+      "response": "箭头所指的是：**浆细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_006.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "巨幼|巨变",
+        "幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨幼|巨变",
+        "幼红"
+      ],
+      "response": "箭头所指的细胞为：**原始淋巴细胞（淋巴母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_007.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "巨",
+        "晚幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨",
+        "晚幼粒"
+      ],
+      "response": "箭头所指的是：**嗜中性粒细胞缺颗粒（低颗粒性/脱颗粒中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_008.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "裂",
+        "红细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "裂",
+        "红细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**裂片红细胞（红细胞碎片，schistocyte）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_009.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "泪滴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "泪滴"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **泪滴形红细胞**（泪滴样红细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_013.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "分裂"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "分裂"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（中间）的目标是：**有丝分裂象（处于中期的分裂核）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202101）_3a4c05fa_image_014.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "血小板",
+        "聚集"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "血小板",
+        "聚集"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（中间成堆的紫色小颗粒）为**血小板聚集/血小板团块**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_002.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "中幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼粒"
+      ],
+      "response": "箭头所指的是 **嗜碱性粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_003.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "嗜碱",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "嗜碱",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **嗜碱性粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_004.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "晚幼粒"
+      ],
+      "response": "箭头所指的细胞为：**中性杆状核粒细胞（杆状中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_005.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "嗜酸",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "粒细胞"
+      ],
+      "miss_keywords": [
+        "嗜酸"
+      ],
+      "response": "箭头所指的是：**早幼粒细胞（早期粒细胞，promyelocyte）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_006.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "豪焦|豪-焦|Howell|Jolly"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "豪焦|豪-焦|Howell|Jolly"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指为红细胞内的 **Howell‑Jolly 小体（核残余小体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_007.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "巨",
+        "分叶",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "分叶",
+        "粒细胞"
+      ],
+      "miss_keywords": [
+        "巨"
+      ],
+      "response": "箭头所指的是 **过度分叶的中性粒细胞（多分叶中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_008.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "靶形"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "靶形"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**靶形红细胞（靶细胞，codocyte）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_009.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "皱缩"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "皱缩"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**棘状红细胞（echinocyte，皱缩红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_010.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "铁粒幼"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "铁粒幼"
+      ],
+      "response": "箭头所指的是红细胞内的 **Pappenheimer 小体（含铁颗粒/含铁小体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/全国血细胞形态学检查室间质量评价图（202102）_d070be75_image_011.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "血小板"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "血小板"
+      ],
+      "response": "嗜碱性粒细胞",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_024.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "Auer|auer|奥氏"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "Auer|auer|奥氏"
+      ],
+      "response": "箭头所指的是 **肥大细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_025.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "中性粒",
+        "中毒|毒性"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "中性粒"
+      ],
+      "miss_keywords": [
+        "中毒|毒性"
+      ],
+      "response": "箭头所指的是**核分叶过多的中性粒细胞（超分叶中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_026.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "分裂"
+      ],
+      "response_present": false,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "分裂"
+      ],
+      "response": "",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_027.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "淋巴"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**小淋巴细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_028.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "正常血小板"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "正常血小板"
+      ],
+      "response": "箭头所指的是：**血小板**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_029.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "单核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "单核"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的细胞为：**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_030.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "低色素|缺铁贫|淡染区扩大"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "低色素|缺铁贫|淡染区扩大"
+      ],
+      "response": "箭头所指的是：**椭圆形红细胞（卵圆形红细胞，ovalocyte/elliptocyte）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_032.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "成骨细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "成骨细胞"
+      ],
+      "response": "箭头所指（中间大片淡紫色区域）为：**骨髓小粒（骨髓碎片）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_033.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "巨核细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨核细胞"
+      ],
+      "response": "箭头所指的是**浆细胞**（形质细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2021/血细胞/国家卫健委临检中心2021年血细胞形态学检查室间质量评价及答案_image_036.png",
+      "year": "2021",
+      "category": "血细胞",
+      "keywords": [
+        "球形红"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "球形红"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**球形红细胞（球形细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_002.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "蓝|贾第鞭"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蓝|贾第鞭"
+      ],
+      "response": "箭头所指的为：**阴道毛滴虫滋养体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_003.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "滋养体"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "疟",
+        "滋养体"
+      ],
+      "response": "箭头所指为：**白细胞内的利什曼原虫无鞭毛体（Leishman‑Donovan 小体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_004.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "配子"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "疟",
+        "配子"
+      ],
+      "response": "箭头所指的是：**血小板聚集（血小板团块）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_005.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "Charcot|夏科"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "Charcot|夏科"
+      ],
+      "response": "箭头所指的是：**植物纤维（粪便中的伪寄生物）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_006.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "阴道毛滴虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "阴道毛滴虫"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的目标为**阴道毛滴虫滋养体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_007.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "阿米巴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "阿米巴"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是 **共栖阿米巴（*Entamoeba coli*）成熟包囊**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_008.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "牛肉绦虫|牛带绦虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "牛肉绦虫|牛带绦虫"
+      ],
+      "miss_keywords": [],
+      "response": "牛带绦虫的孕节片（压片标本）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_009.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "旋毛虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "旋毛虫"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**旋毛虫包囊幼虫**（寄生在横纹肌中的旋毛虫幼虫）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_010.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "蛲虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "卵"
+      ],
+      "miss_keywords": [
+        "蛲虫"
+      ],
+      "response": "图中箭头所指的是：**姜片虫卵（Fasciolopsis buski 卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_011.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "蛲虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蛲虫"
+      ],
+      "response": "图中间的目标是：**蛔虫成虫（雌虫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_012.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "钩虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "卵"
+      ],
+      "miss_keywords": [
+        "钩虫"
+      ],
+      "response": "蛔虫未受精卵",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_013.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "绦虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "卵"
+      ],
+      "miss_keywords": [
+        "绦虫"
+      ],
+      "response": "图中箭头所指的目标为：**人蛔虫受精卵**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_014.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "蛔虫",
+        "卵",
+        "受精"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "蛔虫",
+        "卵",
+        "受精"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的目标是：**蛔虫未受精卵**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_015.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "蛔虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "蛔虫"
+      ],
+      "miss_keywords": [],
+      "response": "这是**人蛔虫成虫**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/寄生虫/全国寄生虫形态学检查室间质量评价图（2022），附2007~2021年合集_6126d1b3_image_018.jpg",
+      "year": "2022",
+      "category": "寄生虫",
+      "keywords": [
+        "螨"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "螨"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的目标是：**毛囊蠕形螨（蠕形螨）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_002.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "白细胞|wbc"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "白细胞|wbc"
+      ],
+      "miss_keywords": [],
+      "response": "尿液沉渣中的白细胞（中性粒细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_003.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "磷酸钙"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "磷酸钙"
+      ],
+      "response": "尿液沉渣中的**细菌团块（大量聚集的细菌）**",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_004.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "移行上皮"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "移行上皮"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**尿液沉渣中的移行上皮细胞（尾状/变性型）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_005.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "颗粒管型"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "颗粒管型"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**颗粒管型（尿液管型的一种）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_006.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "透明管"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "透明管"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**透明管型（尿液透明管型）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_007.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "尿酸结晶"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "尿酸结晶"
+      ],
+      "response": "图中箭头所指的目标是：**尿液沉渣中的氯化钠结晶**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_008.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "线索细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "线索细胞"
+      ],
+      "response": "尿液沉渣中的**白细胞团（脓细胞团）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_009.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "草酸钙"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "草酸钙"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（中间）的目标为：**尿液中的草酸钙结晶（草酸钙二水合物，典型信封样晶体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_010.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "蜡样管型|宽幅管型"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "蜡样管型|宽幅管型"
+      ],
+      "miss_keywords": [],
+      "response": "蜡样管型（宽蜡样管型）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_011.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "红细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "红细胞"
+      ],
+      "response": "图中箭头所指的是：**尿液沉渣中的中性粒细胞（多核白细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_012.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "磷酸铵镁"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "磷酸铵镁"
+      ],
+      "response": "草酸钙单水合物结晶",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_013.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "肾小管上皮"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "肾小管上皮"
+      ],
+      "response": "图中箭头所指的是：**淀粉颗粒（尿沉渣中的淀粉样伪影，多为手套粉等污染物）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_014.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "吞噬细胞|巨噬细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "吞噬细胞|巨噬细胞"
+      ],
+      "response": "花粉颗粒（外源性污染物）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_015.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "原虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "原虫"
+      ],
+      "response": "箭头所指的是：**阴道毛滴虫（滴虫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2022），附2007-2021年内容_d1ed391b_image_018.jpg",
+      "year": "2022",
+      "category": "尿沉渣",
+      "keywords": [
+        "胆固醇"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "胆固醇"
+      ],
+      "miss_keywords": [],
+      "response": "尿液沉渣中的 **胆固醇结晶**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_002.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "原|幼",
+        "单核细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "原|幼"
+      ],
+      "miss_keywords": [
+        "单核细胞"
+      ],
+      "response": "箭头所指的是：**原始粒细胞（髓母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_004.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "分叶",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "分叶",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **过分叶中性粒细胞（多分叶中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_005.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "Auer|奥氏"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "Auer|奥氏"
+      ],
+      "response": "箭头所指的是：**原始粒细胞（白血病原始细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_006.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "晚幼红"
+      ],
+      "response": "箭头所指的是：**小淋巴细胞（成熟淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_007.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "骨髓瘤|浆细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "骨髓瘤|浆细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **浆细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_008.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "缗钱"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "缗钱"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**红细胞缗钱状排列（叠钱样红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_009.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "巨幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨幼红"
+      ],
+      "response": "图中箭头所指（中间的大细胞）为**噬血细胞（组织细胞）出现血细胞吞噬现象**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_010.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "中幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼红"
+      ],
+      "response": "箭头所指的是**淋巴细胞（小淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_011.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "反应|刺激",
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "反应|刺激",
+        "淋巴"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的细胞是 **异型淋巴细胞（反应性淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图(202202),附历年内容_image_013.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "篮细胞|蓝细胞|涂抹细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "篮细胞|蓝细胞|涂抹细胞"
+      ],
+      "response": "箭头所指的是**涂片细胞（破碎细胞、篮式细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_002.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "晚幼粒"
+      ],
+      "response": "箭头所指的细胞为**中性粒细胞中幼粒细胞（中幼粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_003.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "未成熟|幼",
+        "嗜碱",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "粒细胞"
+      ],
+      "miss_keywords": [
+        "未成熟|幼",
+        "嗜碱"
+      ],
+      "response": "箭头所指的是**中性粒细胞的中毒性颗粒（中毒颗粒）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_004.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "未成熟|幼",
+        "嗜酸",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "未成熟|幼",
+        "嗜酸",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**嗜酸性中幼粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_005.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "原|幼",
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "原|幼",
+        "淋巴"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**POX染色阴性的淋巴母细胞（白血病原始细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_006.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "网织红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "网织红"
+      ],
+      "response": "图中箭头所指（及中间细长新月形结构）为红细胞内的**恶性疟原虫（Plasmodium falciparum）寄生体**，包括多环状滋养体和新月形配子体。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_007.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "靶形"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "靶形"
+      ],
+      "response": "箭头所指的细胞为**靶细胞（codocyte）**，属于异常红细胞形态。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_008.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "破骨细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "破骨细胞"
+      ],
+      "response": "图中箭头所指的是：**巨核细胞（骨髓巨核细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_009.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "豪|焦|Howell|Jolly"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "豪|焦|Howell|Jolly"
+      ],
+      "miss_keywords": [],
+      "response": "Howell‑Jolly小体（含核残余的红细胞内包涵体）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_010.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "椭圆",
+        "红"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "椭圆",
+        "红"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **椭圆形红细胞（雪茄形红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202201），附2007~2021年合集_d39be88c_image_011.jpg",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "巨核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "巨核"
+      ],
+      "miss_keywords": [],
+      "response": "这是一个**无核的巨核细胞胞质片段（巨核细胞大片胞质残片）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_002.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "浆细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "浆细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**浆细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_003.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "成骨"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "成骨"
+      ],
+      "response": "箭头所指的是：**巨核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_004.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "毒",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "毒",
+        "粒细胞"
+      ],
+      "response": "箭头所指的是：**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_005.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "早幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼红"
+      ],
+      "response": "箭头所指（中间的大细胞）为：**浆细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_006.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "多染性",
+        "嗜多色"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "多染性"
+      ],
+      "miss_keywords": [
+        "嗜多色"
+      ],
+      "response": "多染性红细胞（即网织红细胞）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_007.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "裂"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "裂"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**红细胞碎片（裂红细胞/裂片细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_008.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "组织细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "组织细胞"
+      ],
+      "response": "箭头所指的是巨噬细胞胞质内的**利什曼原虫无鞭毛体（利杜体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_009.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "单核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "单核"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（中间）的细胞是：**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_010.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "分裂"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "分裂"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**处于有丝分裂中期的细胞（中期分裂象）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2022/血细胞/全国血细胞形态学检查室间质量评价图（202203），附历年内容_5be0d4fc_image_013.png",
+      "year": "2022",
+      "category": "血细胞",
+      "keywords": [
+        "血小板聚集"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "血小板聚集"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**血小板聚集成团（血小板团块）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_001.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "大滋养体"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "疟",
+        "大滋养体"
+      ],
+      "response": "这是**染色沉淀物（染色伪影）**，不是血细胞。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_002.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "环状体"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "疟",
+        "环状体"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指为：**红细胞内的疟原虫环状滋养体（疟原虫环状体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_003.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "阴道毛滴虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "阴道毛滴虫"
+      ],
+      "miss_keywords": [],
+      "response": "阴道毛滴虫（Trichomonas vaginalis）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_005.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "阿米巴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "阿米巴"
+      ],
+      "response": "花粉粒",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_006.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "华支睾|肝吸虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "华支睾|肝吸虫"
+      ],
+      "response": "这是一个**蛔虫卵（蛔虫受精卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_007.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "蛲虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蛲虫"
+      ],
+      "response": "钩虫成虫（肠道线虫）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_008.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "锥虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "锥虫"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**锥虫（血液锥虫的血鞭毛体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_009.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "蛲虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "卵"
+      ],
+      "miss_keywords": [
+        "蛲虫"
+      ],
+      "response": "图中箭头所指的目标是 **钩虫卵**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_010.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "蛲虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "蛲虫",
+        "卵"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**蛲虫卵（蛲虫虫卵，Enterobius vermicularis 卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_011.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "鞭虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "鞭虫"
+      ],
+      "response": "图中箭头所指的是一条线虫样寄生虫（成虫）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_012.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "杜|利"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "杜|利"
+      ],
+      "response": "箭头所指的是：**油滴伪影（脂滴）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_013.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "鞭虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "鞭虫",
+        "卵"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**鞭虫卵（Trichuris trichiura 卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_014.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "裂殖体"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "疟",
+        "裂殖体"
+      ],
+      "response": "箭头所指的是**血小板聚集形成的血小板团块**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_015.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "Charcot|夏科"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "Charcot|夏科"
+      ],
+      "response": "针状单钠尿酸盐结晶（痛风性尿酸盐结晶）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/寄生虫/全国寄生虫形态学检查室间质量评价图（2023），附2007~2022年合集_63c47344_image_019.jpg",
+      "year": "2023",
+      "category": "寄生虫",
+      "keywords": [
+        "旋毛虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "旋毛虫"
+      ],
+      "response": "箭头所指的是木板上的木纹结（年轮样木节），不是细胞。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_002.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "红细胞管型|混合细胞管型"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "红细胞管型|混合细胞管型"
+      ],
+      "response": "箭头所指的是 **白细胞管型**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_003.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "红细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "红细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的目标为：**红细胞（影形红细胞／溶血红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_004.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "草酸钙"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "草酸钙"
+      ],
+      "response": "图中箭头所指的目标是：**淀粉颗粒（多为手套粉污染物）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_005.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "白细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "白细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**白细胞团（尿液白细胞聚集）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_006.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "马尿酸"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "马尿酸"
+      ],
+      "miss_keywords": [],
+      "response": "马尿酸盐结晶（马尿酸结晶）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_007.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "磷酸钙"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "磷酸钙"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指（及中间成束状结构）为：**尿液沉渣中的磷酸钙结晶**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_008.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "颗粒管型"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "颗粒管型"
+      ],
+      "miss_keywords": [],
+      "response": "颗粒管型",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_009.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "尿酸结晶"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "尿酸结晶"
+      ],
+      "response": "图中箭头所指的是 **草酸钙结晶（多为草酸钙二水合物，信封样晶体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_010.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "鳞状上皮"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "鳞状上皮"
+      ],
+      "miss_keywords": [],
+      "response": "鳞状上皮细胞团（尿路鳞状上皮细胞片）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_011.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "移行上皮"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "移行上皮"
+      ],
+      "response": "箭头所指的是：**尿白细胞团（白细胞聚集体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_012.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "真菌|霉菌|酵母|孢子"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "真菌|霉菌|酵母|孢子"
+      ],
+      "miss_keywords": [],
+      "response": "尿液沉渣中的酵母样真菌（念珠菌）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_013.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "原虫|微生物"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "原虫|微生物"
+      ],
+      "response": "箭头所指的目标为：**阴道毛滴虫（滴虫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_014.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "黏液丝"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "黏液丝"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**尿液沉渣中的黏液丝（黏液线）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_015.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "透明管型"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "透明管型"
+      ],
+      "response": "图中箭头所指的目标为：**颗粒管型**（尿液沉渣中一种管型）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2023），附2007-2022年内容_ccc972b0_image_016.jpg",
+      "year": "2023",
+      "category": "尿沉渣",
+      "keywords": [
+        "移行上皮"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "移行上皮"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（中间）的目标是：**移行上皮细胞（成团的尿路移行上皮细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_001.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "巨核"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨核"
+      ],
+      "response": "箭头所指的是一个**噬血细胞（活化的组织细胞）**，胞质内可见被吞噬的血细胞。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_003.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "双核",
+        "中幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "双核",
+        "中幼粒"
+      ],
+      "response": "图中箭头所指的是一个**中性粒细胞，胞质内可见被其吞噬的细胞成分，属白细胞吞噬（噬中性粒细胞）现象。**",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_004.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "原",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的细胞为：**髓母细胞（原始粒细胞，髓系原始细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_005.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "单核"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "原"
+      ],
+      "miss_keywords": [
+        "单核"
+      ],
+      "response": "箭头所指的是：**淋巴母细胞（急性淋巴细胞白血病的原始淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_006.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "缗钱"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "缗钱"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**红细胞缗钱状排列（红细胞叠连、钱串状）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_007.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "毒",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "粒细胞"
+      ],
+      "miss_keywords": [
+        "毒"
+      ],
+      "response": "箭头所指的是**中性分叶核粒细胞（成熟中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_008.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "破骨"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "破骨"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指（中间的大细胞）为：**破骨细胞（多核巨细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_009.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "Howell|Jolly小体|豪"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "Howell|Jolly小体|豪"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是红细胞内的 **Howell‑Jolly 小体（核残余）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_010.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "成骨"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "成骨"
+      ],
+      "response": "箭头所指的是：**浆细胞裸核（脱浆核）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202301），附2007-2022年内容_56495a08_image_012.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "裂"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "裂"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**裂片红细胞（裂体红细胞，schistocyte）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_002.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "巨",
+        "杆",
+        "粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "粒"
+      ],
+      "miss_keywords": [
+        "巨",
+        "杆"
+      ],
+      "response": "箭头所指细胞为 **分叶核中性粒细胞**（核呈双叶，形态类似 Pelger-Huët 样中性粒细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_003.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "幼",
+        "单核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "幼",
+        "单核"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**前单核细胞（单核系幼稚细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_004.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "巨幼变|巨变"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨幼变|巨变"
+      ],
+      "response": "箭头所指的是：**异型（反应性）淋巴细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_005.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "单核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "单核"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_006.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "嗜多色|多染"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "嗜多色|多染"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **多染性红细胞（网织红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_007.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "靶形"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "靶形"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **靶形红细胞（靶细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_008.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "早幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼粒"
+      ],
+      "response": "箭头所指的是**原始细胞（白血病原始细胞，形态更偏原单核细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_009.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "早幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼红"
+      ],
+      "response": "箭头所指的是：**原始淋巴细胞（淋巴母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_010.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "中幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼粒"
+      ],
+      "response": "箭头所指的是**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202302），附历年内容_d8b0a018_image_012.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "卫星|玫瑰花"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "卫星|玫瑰花"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是附着在中性粒细胞周围的血小板，即 **血小板卫星现象**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_002.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "淋巴"
+      ],
+      "miss_keywords": [
+        "原"
+      ],
+      "response": "箭头所指的是：**淋巴母细胞**（急性淋巴细胞白血病的白血病细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_003.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "红细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "原"
+      ],
+      "miss_keywords": [
+        "红细胞"
+      ],
+      "response": "图中箭头所指的细胞是：**原始淋巴细胞（淋巴母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_004.png",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "奥氏|Auer"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "奥氏|Auer"
+      ],
+      "response": "箭头所指（中间成堆的细胞）为：**淋巴母细胞（原始淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_005.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "晚幼红"
+      ],
+      "response": "箭头所指的是：**小淋巴细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_006.png",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "异型|反应|刺激",
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "淋巴"
+      ],
+      "miss_keywords": [
+        "异型|反应|刺激"
+      ],
+      "response": "箭头所指的是：**原淋巴细胞（淋巴母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_007.png",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "早幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼粒"
+      ],
+      "response": "图中箭头所指的是：**单核母细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_008.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "泪滴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "泪滴"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**泪滴形红细胞（滴状红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_009.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "中幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼红"
+      ],
+      "response": "箭头所指的是：**小淋巴细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_010.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "巨核"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨核"
+      ],
+      "response": "这是一个**噬细胞（噬血细胞/组织细胞），正在吞噬另一血细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2023/血细胞/全国血细胞形态学检查室间质量评价图（202303），附历年内容_f1fa66f5_image_011.jpg",
+      "year": "2023",
+      "category": "血细胞",
+      "keywords": [
+        "血小板聚"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "血小板聚"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**血小板聚集（血小板团块）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_002.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "Charcot|夏科"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "Charcot|夏科"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的目标为：**夏科‑莱登结晶**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_003.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "环状体"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "疟"
+      ],
+      "miss_keywords": [
+        "环状体"
+      ],
+      "response": "图中箭头所指的是：**红细胞内的恶性疟原虫环状滋养体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_004.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "阿米巴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "阿米巴"
+      ],
+      "response": "箭头所指为**旋毛虫肌肉幼虫（包囊内幼虫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_005.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "阴道毛滴虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "阴道毛滴虫"
+      ],
+      "response": "溶组织内阿米巴滋养体（可见吞噬红细胞的滋养体）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_006.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "配子"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "疟",
+        "配子"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是**恶性疟原虫（Plasmodium falciparum）的新月形/香蕉形配子体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_007.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "蛔虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "蛔虫"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**蛔虫成虫（Ascaris lumbricoides）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_008.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "蛔虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蛔虫"
+      ],
+      "response": "图中箭头所指的目标为：**带绦虫卵（Taenia spp. 卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_009.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "杜|利"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "杜|利"
+      ],
+      "miss_keywords": [],
+      "response": "利什曼原虫的无鞭毛体（杜氏小体）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_010.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "蛲虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "蛲虫"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**蛲虫成虫**（肠道线虫之一）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_011.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "蓝",
+        "贾",
+        "鞭毛"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蓝",
+        "贾",
+        "鞭毛"
+      ],
+      "response": "这是 **阴道毛滴虫滋养体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_012.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "旋毛虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "旋毛虫"
+      ],
+      "response": "箭头所指的结构是**帕齐尼小体（环层小体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_013.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "真菌|孢子|酵母"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "真菌|孢子|酵母"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指为**念珠菌的芽生孢子（白色念珠菌伪菌丝上的酵母样细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_014.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "钩虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "钩虫"
+      ],
+      "response": "这是**蛔虫卵**（Ascaris lumbricoides 的卵）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_015.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "阿米巴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "阿米巴"
+      ],
+      "response": "图中箭头所指的为：**环孢子虫卵囊**（Cyclospora 卵囊）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/寄生虫/全国寄生虫形态学检查室间质量评价图（2024），附历年内容_09e32ad3_image_018.jpg",
+      "year": "2024",
+      "category": "寄生虫",
+      "keywords": [
+        "华支睾|肝吸虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "华支睾|肝吸虫",
+        "卵"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的目标为：**华支睾吸虫卵（肝吸虫卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_003.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "白细胞|脓细胞|wbc"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "白细胞|脓细胞|wbc"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是**尿白细胞团（白细胞聚集）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_004.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "鳞状上皮"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "鳞状上皮"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是**鳞状上皮细胞（尿沉渣中的鳞状上皮细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_005.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "脂肪颗粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "脂肪颗粒"
+      ],
+      "response": "箭头所指的是：**白细胞（中性粒细胞，尿白细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_006.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "鳞状上皮"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "鳞状上皮"
+      ],
+      "response": "图中箭头所指的是：**阴道毛滴虫（尿滴虫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_007.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "颗粒管"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "颗粒管"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的目标为：**颗粒管型（尿液沉渣中的颗粒管型）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_008.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "上皮细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "上皮细胞"
+      ],
+      "response": "图中箭头所指（中间）的目标是：**多形核中性粒细胞团（白细胞团块）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_009.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "红细胞管"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "红细胞管"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的结构是：**红细胞管型**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_010.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "吞噬细胞|巨噬细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "吞噬细胞|巨噬细胞"
+      ],
+      "response": "箭头所指的是：**椭圆脂肪体（泡沫细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_011.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "血液管|红细胞管"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "血液管|红细胞管"
+      ],
+      "response": "颗粒管型（尿液沉渣中的颗粒管型）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_012.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "胆固醇"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "胆固醇"
+      ],
+      "response": "图中箭头所指的是**氯化钠结晶**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_013.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "尿酸铵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "尿酸铵"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的为：**双尿酸铵结晶（刺苹果样结晶）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_014.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "亮氨酸"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "亮氨酸"
+      ],
+      "response": "尿液沉渣中的**碳酸钙结晶**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_015.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "精子"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "精子"
+      ],
+      "response": "尿液沉渣中的**黏液丝**（粘液丝）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_016.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "胆红素"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "胆红素"
+      ],
+      "response": "图中箭头所指的是 **尿酸铵结晶（ammonium biurate，棘球状结晶）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/尿沉渣/全国尿液沉渣形态学检查室间质量评价图（2024）_fa67f418_image_022.png",
+      "year": "2024",
+      "category": "尿沉渣",
+      "keywords": [
+        "细菌"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "细菌"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**细菌（小杆菌状）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_002.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "巨幼",
+        "幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨幼",
+        "幼红"
+      ],
+      "response": "箭头所指细胞为：**原始淋巴细胞（淋巴母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_004.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "巨核"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨核"
+      ],
+      "response": "箭头所指的是**破碎细胞（涂片细胞、篮状细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_005.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "巨幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨幼红"
+      ],
+      "response": "箭头所指的是：**异型淋巴细胞（反应性淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_006.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "早幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼粒"
+      ],
+      "response": "箭头所指的是髓系原始细胞胞质内的 **Auer 小体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_007.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼红"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "晚幼红"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**有核红细胞（晚幼红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_008.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "粒"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "原",
+        "粒"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（中间）的细胞为**原始粒细胞（髓系原始细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_009.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "嗜碱",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "嗜碱",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**嗜碱性粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_010.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "泪滴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "泪滴"
+      ],
+      "response": "箭头所指的是 **椭圆形红细胞（椭圆红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_012.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "卫星|玫瑰花"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "卫星|玫瑰花"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是围绕中性粒细胞成环排列的**血小板**，属于**血小板卫星现象**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202401），附历年内容_7855960d_image_014.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "疟"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "疟"
+      ],
+      "response": "核过度分叶的中性粒细胞（多叶中性粒细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_002.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "单核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "单核"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_004.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "幼",
+        "单核"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "单核"
+      ],
+      "miss_keywords": [
+        "幼"
+      ],
+      "response": "箭头所指的是：**单芽细胞（原单核细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_005.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "巨核"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨核"
+      ],
+      "response": "这是**肥大细胞**（mast cell）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_006.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "原|幼",
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "原|幼"
+      ],
+      "miss_keywords": [
+        "淋巴"
+      ],
+      "response": "箭头所指的是白血病原始髓细胞（髓母细胞 / 原始粒细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_007.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "分裂"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "分裂"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**有丝分裂中期像（中期分裂象）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_008.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "蓝细胞|篮细胞|涂抹细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蓝细胞|篮细胞|涂抹细胞"
+      ],
+      "response": "箭头所指的是：**毛细胞（毛细胞白血病细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_009.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "分叶",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "分叶",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**核过分叶的中性粒细胞（过度分叶中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_011.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "中幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼粒"
+      ],
+      "response": "箭头所指（中间）的细胞为：**中性粒细胞系后（晚）幼粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_012.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "网织红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "网织红"
+      ],
+      "response": "图中箭头所指的是**嗜碱性点彩红细胞**（红细胞内可见弥散分布的细小蓝紫色颗粒）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202402）_06805572_image_018.png",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "嗜酸",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "嗜酸",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**嗜酸性粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_002.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "晚幼粒"
+      ],
+      "response": "箭头所指的是 **Pelger-Huët样低分叶中性粒细胞**（双叶、哑铃状核的中性粒细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_003.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "杆",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "粒细胞"
+      ],
+      "miss_keywords": [
+        "杆"
+      ],
+      "response": "箭头所指的是：**Pelger‑Huët样低分叶中性粒细胞（核分叶减少的中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_006.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "早幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼红"
+      ],
+      "response": "淋巴母细胞",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_007.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "红细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "原",
+        "红细胞"
+      ],
+      "response": "箭头所指的细胞为：**浆细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_008.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "豪|Howell"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "豪|Howell"
+      ],
+      "response": "箭头所指的是：**小淋巴细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_009.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "铁粒幼"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "铁粒幼"
+      ],
+      "response": "箭头所指的目标细胞是**嗜碱性粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_010.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "中幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼红"
+      ],
+      "response": "箭头所指的是一个**髓系原始细胞（原粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_011.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "嗜多色"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "嗜多色"
+      ],
+      "response": "箭头所指的是 **多染性红细胞（网织红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_013.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "肥大|组织嗜碱"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "肥大|组织嗜碱"
+      ],
+      "response": "箭头所指的是：**Burkitt细胞（L3型淋巴母细胞，典型多空泡淋巴母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2024/血细胞/全国血细胞形态学检查室间质量评价图（202403）_2078055c_image_014.jpg",
+      "year": "2024",
+      "category": "血细胞",
+      "keywords": [
+        "椭圆"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "椭圆"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **椭圆形红细胞（椭圆红细胞 / 卵圆形红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_008.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "绦虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "绦虫",
+        "卵"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是 **带绦虫卵（Taenia spp. 卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_009.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "鞭虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "鞭虫",
+        "卵"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**鞭虫卵（毛首鞭形线虫卵）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_010.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "牛",
+        "绦虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "牛",
+        "绦虫"
+      ],
+      "response": "箭头所指的是：**肝片形吸虫成虫**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_014.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "蛲虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "卵"
+      ],
+      "miss_keywords": [
+        "蛲虫"
+      ],
+      "response": "图中箭头所指的目标为：**钩虫卵**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_016.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "Charcot|夏科"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "Charcot|夏科"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的目标是：**夏科-雷登结晶（Charcot‑Leyden 结晶）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_017.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "蛔虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "蛔虫"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**蛔虫（人蛔虫成虫）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_019.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "猪",
+        "绦虫"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "绦虫"
+      ],
+      "miss_keywords": [
+        "猪"
+      ],
+      "response": "图中箭头所指的是：**微小绦虫（Hymenolepis nana）的头节**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_022.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "阴道毛滴虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "阴道毛滴虫"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是 **阴道毛滴虫滋养体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_023.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "蓝",
+        "贾",
+        "鞭"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蓝",
+        "贾",
+        "鞭"
+      ],
+      "response": "图中箭头所指的是：**阴道毛滴虫滋养体**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_025.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "华支睾|肝吸虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "卵"
+      ],
+      "miss_keywords": [
+        "华支睾|肝吸虫"
+      ],
+      "response": "图中箭头所指的目标为：**钩虫卵**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_028.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "杜|利"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "杜|利"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **利什曼原虫的无鞭毛体（杜氏小体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_029.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "疟",
+        "环"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "疟",
+        "环"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**红细胞内疟原虫环状体（早期滋养体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_032.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "真菌|孢子|酵母"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "真菌|孢子|酵母"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**酵母样真菌（念珠菌芽生孢子）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_034.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "钩虫",
+        "卵"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "钩虫",
+        "卵"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**钩虫卵**（十二指肠钩口线虫/美洲板口线虫卵）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/寄生虫/国家卫健委临检中心2025年第1次全国寄生虫形态学检查室间质量评价_667d97f4_image_037.jpg",
+      "year": "2025",
+      "category": "寄生虫",
+      "keywords": [
+        "阿米巴"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "阿米巴"
+      ],
+      "response": "蛔虫胚胎化卵（蛔虫受精卵）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_011.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "红细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "红细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**红细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_019.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "线索细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "线索细胞"
+      ],
+      "response": "箭头所指为：**移行上皮细胞团（尿路上皮细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_022.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "白细胞管型"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "白细胞管型"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指（中间的结构）是 **白细胞管型**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_024.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "巨"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨"
+      ],
+      "response": "卵圆脂肪小体（含大量脂肪滴的肾小管上皮细胞）",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_027.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "颗粒管型"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "颗粒管型"
+      ],
+      "miss_keywords": [],
+      "response": "尿液沉渣中的**颗粒管型**",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_028.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "肾小管上皮"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "肾小管上皮"
+      ],
+      "response": "箭头所指的目标是：**脂肪管型**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_030.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "脂肪颗粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "脂肪颗粒"
+      ],
+      "response": "箭头所指的是：**无定形尿酸盐结晶团**（尿液中的无定形结晶聚集体）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_032.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "白细胞|wbc"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "白细胞|wbc"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是尿沉渣中的**白细胞（主要为中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_037.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "真菌|孢子|酵母"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "真菌|孢子|酵母"
+      ],
+      "response": "箭头所指的目标是：**透明管型（尿液透明管型）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_038.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "蜡样"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "蜡样"
+      ],
+      "response": "这是尿液沉渣中的**透明管型**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_042.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "磷酸钙"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "磷酸钙"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是：**尿沉渣中的磷酸钙结晶（呈放射状簇集排列）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_044.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "马尿酸结"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "马尿酸结"
+      ],
+      "response": "图中箭头所指的目标为：**透明管型**（尿液管型中的一种）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_045.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "阴道毛滴虫"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "阴道毛滴虫"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**阴道毛滴虫（Trichomonas vaginalis）**",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_050.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "马尿酸|胆固醇"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "马尿酸|胆固醇"
+      ],
+      "response": "箭头所指的是：**玻璃碎片（载玻片伪影）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/尿沉渣/国家卫健委临检中心2025年尿沉渣形态学检查室间质量评价_06d21fb8_image_059.png",
+      "year": "2025",
+      "category": "尿沉渣",
+      "keywords": [
+        "鳞状上皮"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "鳞状上皮"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**鳞状上皮细胞（扁平上皮细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_003.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "异型|刺激|反应",
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "异型|刺激|反应",
+        "淋巴"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**异型淋巴细胞（反应性淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_004.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "晚幼红"
+      ],
+      "response": "箭头所指的是**小淋巴细胞（成熟淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_005.jpg",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "早幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼粒"
+      ],
+      "response": "图中箭头所指的细胞为：**淋巴母细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_006.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "中幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼红"
+      ],
+      "response": "箭头所指的是：**成熟淋巴细胞（小淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_007.jpg",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "早幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "早幼红"
+      ],
+      "response": "箭头所指的是：**原始粒细胞（髓母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_008.jpg",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "杜勒|Dohle"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "杜勒|Dohle"
+      ],
+      "response": "过分叶中性粒细胞（核多达5叶以上的中性粒细胞）。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_009.jpg",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "铁粒幼"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "铁粒幼"
+      ],
+      "response": "箭头所指的是：**毛细胞（毛细胞白血病细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_010.jpg",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "戈谢"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "戈谢"
+      ],
+      "response": "箭头所指的是：**被巨噬细胞吞噬的红细胞（噬血现象）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_012.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "空泡"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "空泡"
+      ],
+      "response": "图中箭头所指的细胞是：**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第1次全国血细胞形态识别室间质量评价_5b98765c_image_014.jpg",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "组织嗜碱|肥大"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "组织嗜碱|肥大"
+      ],
+      "response": "箭头所指的是：**白细胞核碎片（核影）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_005.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "单核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "单核"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指（中央）的细胞为：**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_006.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "巨",
+        "杆",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "杆",
+        "粒细胞"
+      ],
+      "miss_keywords": [
+        "巨"
+      ],
+      "response": "箭头所指的是：**杆状核中性粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_007.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "幼",
+        "单核"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "单核"
+      ],
+      "miss_keywords": [
+        "幼"
+      ],
+      "response": "箭头所指（中间）的细胞为**白血病单原细胞（单核系原始细胞，单原细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_008.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "淋巴"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的细胞是**淋巴细胞（小淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_009.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "原",
+        "单核"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "原",
+        "单核"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（中间）的细胞为**单芽细胞（单核细胞系原始细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_010.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "巨幼",
+        "幼红"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨幼",
+        "幼红"
+      ],
+      "response": "箭头所指的是：**浆细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_011.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "嗜碱",
+        "点彩"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "嗜碱",
+        "点彩"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是**嗜碱性点彩红细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_014.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "嗜多色"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "嗜多色"
+      ],
+      "response": "箭头所指的是：**多染性红细胞（网织红细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_015.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "分叶",
+        "多",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [
+        "分叶",
+        "粒细胞"
+      ],
+      "miss_keywords": [
+        "多"
+      ],
+      "response": "箭头所指的是 **过度分叶的中性粒细胞（核过分叶中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第2次全国血细胞形态学检查室间质量评价_36b5f5a9_image_018.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "Auer|奥氏"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "Auer|奥氏"
+      ],
+      "response": "箭头所指的细胞是：**淋巴细胞（成熟淋巴细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_004.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "杆状",
+        "粒细胞"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "杆状",
+        "粒细胞"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**杆状核中性粒细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_005.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "中幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "中幼粒"
+      ],
+      "response": "箭头所指的是：**单核细胞**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_006.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "晚幼粒"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "晚幼粒"
+      ],
+      "response": "箭头所指的细胞为：**杆状核中性粒细胞（带形核中性粒细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_007.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "靶形"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "靶形"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是 **靶形红细胞（靶细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_008.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "豪|Howell"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "豪|Howell"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是红细胞内的 **豪-乔利小体（Howell‑Jolly 小体）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_009.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "原|幼",
+        "淋巴"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "原|幼",
+        "淋巴"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指（或中央）的细胞是：**原始淋巴细胞（淋巴母细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_010.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "巨噬细胞|组织细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "巨噬细胞|组织细胞"
+      ],
+      "response": "箭头所指的是**噬核细胞（LE 细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_012.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "破骨细胞"
+      ],
+      "response_present": true,
+      "score": 0,
+      "hit_keywords": [],
+      "miss_keywords": [
+        "破骨细胞"
+      ],
+      "response": "图中箭头所指（中间大片紫色细胞）为：**巨核细胞（骨髓成熟巨核细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_013.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "血小板",
+        "不均|聚集"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "血小板",
+        "不均|聚集"
+      ],
+      "miss_keywords": [],
+      "response": "图中箭头所指的是 **血小板聚集形成的血小板团块**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    },
+    {
+      "file_path": "2025/血细胞/国家卫健委临检中心2025年第3次全国血细胞形态学检查室间质量评价_fa942c44_image_016.png",
+      "year": "2025",
+      "category": "血细胞",
+      "keywords": [
+        "分裂"
+      ],
+      "response_present": true,
+      "score": 1,
+      "hit_keywords": [
+        "分裂"
+      ],
+      "miss_keywords": [],
+      "response": "箭头所指的是：**有丝分裂象（处于中期的分裂细胞）**。",
+      "prompts": [
+        "图中箭头所指（或中间）的目标是什么，中文回答"
+      ]
+    }
+  ],
+  "stats": {
+    "total_samples": 300,
+    "total_score": 131,
+    "accuracy": 0.43666666666666665,
+    "missing_response": 1,
+    "parse_error_annotations": 0,
+    "by_year": {
+      "2021": {
+        "total": 60,
+        "correct": 28,
+        "accuracy": 0.4666666666666667
+      },
+      "2022": {
+        "total": 60,
+        "correct": 28,
+        "accuracy": 0.4666666666666667
+      },
+      "2023": {
+        "total": 60,
+        "correct": 26,
+        "accuracy": 0.43333333333333335
+      },
+      "2024": {
+        "total": 60,
+        "correct": 22,
+        "accuracy": 0.36666666666666664
+      },
+      "2025": {
+        "total": 60,
+        "correct": 27,
+        "accuracy": 0.45
+      }
+    },
+    "by_category": {
+      "寄生虫": {
+        "total": 75,
+        "correct": 37,
+        "accuracy": 0.49333333333333335
+      },
+      "尿沉渣": {
+        "total": 75,
+        "correct": 36,
+        "accuracy": 0.48
+      },
+      "血细胞": {
+        "total": 150,
+        "correct": 58,
+        "accuracy": 0.38666666666666666
+      }
+    }
+  },
+  "parse_errors": []
+}

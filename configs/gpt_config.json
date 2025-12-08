@@ -1,0 +1,24 @@
+{
+  "name": "gpt",
+  "model": "openai/gpt-5.1",
+  "base_url": "https://openrouter.ai/api/v1",
+  "api_key_env": "OPENROUTER_API_KEY",
+  "prompts": [
+    "图中箭头所指（或中间）的目标是什么，中文回答"
+  ],
+  "output_filename": "gpt_results.json",
+  "stream": false,
+  "temperature": 0.6,
+  "image_input": "image_url",
+  "text_first": true,
+  "extra_headers_env": {
+    "HTTP-Referer": "OPENROUTER_HTTP_REFERER",
+    "X-Title": "OPENROUTER_X_TITLE"
+  },
+  "extra_body": {
+    "reasoning": {
+      "enabled": true
+    }
+  },
+  "max_pixels": 802816
+}
