@@ -1,6 +1,8 @@
 # EQA 2021-2025
 [中文说明](README_ZH.md)
 
+This repo uses the EQA exam set to evaluate multimodal LLMs on clinical laboratory morphology (blood cells, parasites, urine sediment) from 2021-2025.
+
 ## Overview
 - External Quality Assessment (EQA) set from the National Health Commission’s clinical lab center; includes morphological exam items for blood cells, parasites, and urine sediment across 2021-2025.  
 - Per year: 30 blood-cell images, 15 parasite images, 15 urine-sediment images.  
