@@ -1,12 +1,12 @@
 {
   "name": "qwen",
-  "model": "qwen-vl",
-  "base_url": "http://127.0.0.1:3333/v1",
-  "api_key_env": "JZL_API_KEY",
+  "model": "qwen3-vl-235b-a22b-thinking",
+  "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "api_key_env": "QWEN_KEY",
   "prompts": [
-    ""
+    "图中箭头所指（或中间）的目标是什么，中文回答"
   ],
-  "output_filename": "qwen_results_pt.json",
+  "output_filename": "qwen_results.json",
   "stream": true,
   "temperature": 0,
   "image_input": "image_url",

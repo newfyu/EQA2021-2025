@@ -4,7 +4,7 @@
   "base_url": "http://127.0.0.1:8001/v1",
   "api_key_env": "JZL_API_KEY",
   "prompts": [
-    ""
+    "图中箭头所指（或中间）的目标是什么，中文回答"
   ],
   "output_filename": "lingjian_results_joint.json",
   "stream": true,
